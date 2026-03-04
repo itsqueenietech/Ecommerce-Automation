@@ -1,0 +1,12 @@
+EcommerceAutomation/
+   .gitignore
+   pom.xml
+   testng.xml
+   src/
+   /target/
+/test-output/
+/.idea/
+/*.iml
+.settings/
+.classpath
+.project
